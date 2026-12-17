@@ -1,0 +1,8 @@
+{
+  "model": "defect_resnet18.pth",
+  "method": "5th percentile of maximum softmax scores on NEU validation split",
+  "threshold": 0.9849759340286255,
+  "validation_samples": 270,
+  "expected_validation_reject_rate_approx": 0.05,
+  "warning": "This only rejects low-confidence inputs. It is not a reliable detector for every out-of-distribution image; high-confidence unknowns can still pass."
+}
