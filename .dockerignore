@@ -1,0 +1,8 @@
+.venv
+venv
+.git
+frontend/node_modules
+frontend/.next
+dataset
+__pycache__
+*.db
